@@ -1,0 +1,9 @@
+{
+  "name": "nha-co-lo-gom-relay",
+  "version": "1.0.0",
+  "description": "May chu trung gian cho game Nha Co Lo Gom (phong choi bang ma phong)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
